@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Niels Teunissen — CV</title>
+<style>
+  @font-face {
+    font-family: 'Space Grotesk';
+    src: url('../templates/fonts/space-grotesk-latin.woff2') format('woff2');
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Space Grotesk';
+    src: url('../templates/fonts/space-grotesk-latin-ext.woff2') format('woff2');
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'DM Sans';
+    src: url('../templates/fonts/dm-sans-latin.woff2') format('woff2');
+    font-weight: 100 1000;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'DM Sans';
+    src: url('../templates/fonts/dm-sans-latin-ext.woff2') format('woff2');
+    font-weight: 100 1000;
+    font-style: normal;
+    font-display: swap;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    line-height: 1.5;
+    color: #1a1a2e;
+    background: #ffffff;
+    padding: 0; margin: 0;
+  }
+  .page { width: 100%; max-width: 210mm; margin: 0 auto; padding: 2px 0; }
+  .header { margin-bottom: 20px; }
+  .header h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 28px; font-weight: 700;
+    color: #1a1a2e; letter-spacing: -0.02em;
+    margin-bottom: 6px; line-height: 1.1;
+  }
+  .header-gradient {
+    height: 2px;
+    background: linear-gradient(to right, hsl(187, 74%, 32%), hsl(270, 70%, 45%));
+    border-radius: 1px; margin-bottom: 10px;
+  }
+  .contact-row {
+    display: flex; flex-wrap: wrap; gap: 8px 14px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10.5px; line-height: 1.4; color: #555;
+  }
+  .contact-row a { color: #555; text-decoration: none; }
+  .contact-row .separator { color: #ccc; }
+  .section { margin-bottom: 18px; }
+  .section-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12px; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.06em;
+    color: hsl(187, 74%, 32%);
+    border-bottom: 1.5px solid #e2e2e2;
+    padding-bottom: 4px; margin-bottom: 10px; line-height: 1.2;
+  }
+  .summary-text { font-size: 11px; line-height: 1.7; color: #2f2f2f; }
+  a { white-space: nowrap; }
+  .competencies-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+  .competency-tag {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px; font-weight: 500;
+    color: hsl(187, 74%, 28%);
+    background: hsl(187, 40%, 95%);
+    padding: 4px 10px; border-radius: 3px;
+    border: 1px solid hsl(187, 40%, 88%);
+  }
+  .job { margin-bottom: 14px; }
+  .job-header {
+    display: flex; justify-content: space-between;
+    align-items: baseline; gap: 12px; margin-bottom: 4px;
+  }
+  .job-company {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12.5px; font-weight: 600;
+    color: hsl(270, 70%, 45%);
+  }
+  .job-period { font-size: 10.5px; color: #777; white-space: nowrap; }
+  .job-role { font-size: 11px; font-weight: 600; color: #333; margin-bottom: 6px; }
+  .job-subtitle { font-size: 10px; color: #888; font-style: italic; margin-bottom: 4px; }
+  .job ul { padding-left: 18px; margin-top: 6px; }
+  .job li { font-size: 10.5px; line-height: 1.6; color: #333; margin-bottom: 4px; }
+  .project { margin-bottom: 12px; }
+  .project-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 11.5px; font-weight: 600;
+    color: hsl(270, 70%, 45%);
+  }
+  .project-desc { font-size: 10.5px; color: #444; margin-top: 3px; line-height: 1.55; }
+  .edu-item { margin-bottom: 8px; }
+  .edu-header {
+    display: flex; justify-content: space-between;
+    align-items: baseline; gap: 12px;
+  }
+  .edu-title { font-weight: 600; font-size: 11px; color: #333; }
+  .edu-org { color: hsl(270, 70%, 45%); font-weight: 500; }
+  .edu-year { font-size: 10px; color: #777; white-space: nowrap; }
+  .skill-category { font-weight: 600; color: #333; font-size: 10.5px; }
+  .skill-item { font-size: 10.5px; color: #444; margin-bottom: 4px; }
+  @media print {
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .page { padding: 0; }
+  }
+  .avoid-break, .job, .project, .edu-item {
+    break-inside: avoid; page-break-inside: avoid;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header avoid-break">
+    <h1>Niels Teunissen</h1>
+    <div class="header-gradient"></div>
+    <div class="contact-row">
+      <span>+31 6 23 01 71 66</span>
+      <span class="separator">|</span>
+      <span>nielsjt@hotmail.com</span>
+      <span class="separator">|</span>
+      <a href="https://linkedin.com/in/njteunissen">linkedin.com/in/njteunissen</a>
+      <span class="separator">|</span>
+      <span>Velp, Nederland (open voor verhuizing)</span>
+    </div>
+  </div>
+
+  <!-- PROFESSIONELE SAMENVATTING -->
+  <div class="section avoid-break">
+    <div class="section-title">Professionele Samenvatting</div>
+    <div class="summary-text">Productmanager met 4 jaar end-to-end eigenaarschap over fysieke productportfolio's (€6M+ omzet, 100+ SKU's, €2M leverancierscontracten) en bewezen cross-functioneel leiderschap in productstrategie, discovery en delivery. Combineert een design thinking-fundament (BASc Industrieel Productontwerp) met zakelijke onderbouwing, stakeholdermanagement en datagedreven prioritering. Voegt momenteel moderne AI-toolingkennis toe via advieswerk in generatieve AI-workflows. Gedreven door klantgerichte, op bewijs gebaseerde productbeslissingen.</div>
+  </div>
+
+  <!-- KERNCOMPETENTIES -->
+  <div class="section">
+    <div class="section-title">Kerncompetenties</div>
+    <div class="competencies-grid">
+      <span class="competency-tag">Productstrategie &amp; Roadmap</span>
+      <span class="competency-tag">Discovery &amp; Delivery</span>
+      <span class="competency-tag">Cross-functioneel Leiderschap</span>
+      <span class="competency-tag">Stakeholdermanagement</span>
+      <span class="competency-tag">Business Case &amp; ROI-analyse</span>
+      <span class="competency-tag">Gebruikersgericht Ontwerpdenken</span>
+      <span class="competency-tag">Levenscyclusbeheer</span>
+      <span class="competency-tag">AI Workflow Engineering</span>
+    </div>
+  </div>
+
+  <!-- WERKERVARING -->
+  <div class="section">
+    <div class="section-title">Werkervaring</div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-company">Geminos</span>
+        <span class="job-period">Mrt 2026 – heden</span>
+      </div>
+      <div class="job-role">Freelance AI Product Consultant <span style="font-weight:400;color:#888;">– Duitsland</span></div>
+      <ul>
+        <li>Adviseer over AI-automatiseringsstrategie voor het generatieve creatieve aanbod: onderzoek tools, ontwikkel prototype workflows en stel productieklare pipelines samen.</li>
+        <li>Prompt engineering en workflowpatronen voor consistente, doelgerichte generatieve AI-output, waardoor iteratiecycli worden verkort en menselijke tussenkomst wordt geminimaliseerd.</li>
+        <li>Vertaal creatieve productiedoelen naar gestructureerde AI-workflows, waarbij de creatieve intentie van eindgebruikers wordt verbonden met het onderliggende modelgedrag.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-company">EMM International (Colad, Finixa)</span>
+        <span class="job-period">Mrt 2022 – feb 2026</span>
+      </div>
+      <div class="job-role">Productmanager <span style="font-weight:400;color:#888;">– Nederland</span></div>
+      <div class="job-subtitle">Productmanager (jul 2025 – feb 2026) · Junior Productmanager (okt 2022 – jun 2025) · Assistent Productmanager (mrt 2022 – sep 2022)</div>
+      <ul>
+        <li>Eigenaar van een gediversifieerd portfolio van vijf grote productgroepen (commodityproducten voor de automobiele nabehandelingsmarkt) met gezamenlijk €6M+ jaaromzet.</li>
+        <li>Verantwoordelijk voor de volledige productlevenscyclus: introducties, klant- en leveranciersrelaties, klachtenafhandeling, updates, salesondersteuning en cross-functionele samenwerking met Marketing en Inkoop.</li>
+        <li>Leidde end-to-end ontwikkeling van geoctrooieerde productconcepten: opstellen van business cases met duidelijke ROI en budget, aansturen van interne technische teams en samenwerken met externe ontwerpers en fabrikanten.</li>
+        <li>Stuurde het geoctrooieerde product door geavanceerde prototypetests en iteratiecycli; identificeerde de noodzaak van een tweede patent en leidde de afstemming tussen uitvinder, externe ontwerpbureaus, leveranciers, management en patentadvocaten.</li>
+        <li>Leidde strategische leveranciersonderhandelingen voor jaarlijkse contractvolumes van €2M. Identificeerde kritieke kwaliteitsproblemen met impact op marktaandeel en klantenvertrouwen. Onderhandelde over voortijdige contractbeëindiging en zorgde voor een naadloze overgang naar een nieuwe leverancier.</li>
+        <li>Vormde de portfoliostrategie voor een nieuwe productlijn; introduceerde marktvraag-gestuurde toevoegingen binnen PBM en aangrenzende chemische accessoires.</li>
+        <li>Herstructureerde de chemische nalevingsworkflow in cross-functioneel partnerschap met Compliance, Inkoop en leveranciersstakeholders.</li>
+        <li>Fuseerde en standaardiseerde dubbele portfolio's na een overname, waarmee de complexiteit over markten werd verminderd en het productassortiment werd gestroomlijnd.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-company">Dolly Cargo Bikes</span>
+        <span class="job-period">Okt 2020 – apr 2021</span>
+      </div>
+      <div class="job-role">Industrieel Productontwerper (Stage) <span style="font-weight:400;color:#888;">– Nederland</span></div>
+      <ul>
+        <li>Ontworpen een industriële bakfiets die Dolly's premium rijkwaliteit onder zware belasting behoudt; gebaseerd op eindgebruikersinterviews, markt- en concurrentieanalyse en onderzoek naar fietsdynamica.</li>
+        <li>Ontwikkeld CAD-referentiemodel, uitgevoerd FEM-analyses, meerdere concepten verfijnd en een definitief ontwerppakket opgeleverd: technische tekeningen, geschaald 3D-geprint prototype en fotorealistische renders.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- PROJECTEN -->
+  <div class="section avoid-break">
+    <div class="section-title">Projecten</div>
+
+    <div class="project">
+      <div class="project-title">Geoctrooieerd Productconcept (EMM International)</div>
+      <div class="project-desc">Leidde de volledige innovatiecyclus van business case tot beslissing voor een tweede patent. Coördineerde de oorspronkelijke uitvinder, externe ontwerpbureaus, leveranciers, intern management en patentadvocaten door rigoureuze prototypetests en iteraties.</div>
+    </div>
+
+    <div class="project">
+      <div class="project-title">Strategische Leveranciersheronderhandeling — €2M Contract (EMM International)</div>
+      <div class="project-desc">Identificeerde een kritiek kwaliteitsrisico dat marktaandeel en klantenvertrouwen op een €2M jaarcontract bedreigde. Onderhandelde over voortijdige beëindiging en zorgde voor een naadloze overgang naar een nieuwe leverancier zonder marktverstoringen.</div>
+    </div>
+
+    <div class="project">
+      <div class="project-title">AI Workflow Recipes (Geminos)</div>
+      <div class="project-desc">Ontwierp prompt- en workflowpatronen die onvoorspelbare generatieve AI omzetten in productieklare creatieve output, waarmee iteratiecycli worden verkort en menselijke tussenkomst wordt geminimaliseerd.</div>
+    </div>
+  </div>
+
+  <!-- OPLEIDING -->
+  <div class="section avoid-break">
+    <div class="section-title">Opleiding</div>
+    <div class="edu-item">
+      <div class="edu-header">
+        <span class="edu-title">BASc Industrieel Productontwerp — <span class="edu-org">Hogeschool Windesheim</span>, Nederland</span>
+        <span class="edu-year">2016 – 2021</span>
+      </div>
+    </div>
+    <div class="edu-item">
+      <div class="edu-header">
+        <span class="edu-title">Semester Abroad — <span class="edu-org">Edinburgh Napier University</span>, Verenigd Koninkrijk</span>
+        <span class="edu-year">2019</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- VAARDIGHEDEN -->
+  <div class="section avoid-break">
+    <div class="section-title">Vaardigheden</div>
+    <div class="skill-item"><span class="skill-category">Productmanagement:</span> Productstrategie, Roadmapping, Discovery &amp; Delivery, Levenscyclusbeheer, Cross-functioneel Leiderschap, Stakeholdermanagement, Business Case-ontwikkeling, ROI-analyse, ERP-systemen</div>
+    <div class="skill-item"><span class="skill-category">Ontwerp &amp; Ontwikkeling:</span> Design Thinking, Gebruikersonderzoek, Prototyping, CAD- en Rendersoftware, FEM-analyse, Adobe Suite</div>
+    <div class="skill-item"><span class="skill-category">AI &amp; Automatisering:</span> Claude Code, Generatieve AI-tools (Figma Weavy, Kling, Higgsfield), Prompt Engineering, Workflowontwerp</div>
+    <div class="skill-item"><span class="skill-category">Talen:</span> Nederlands (Moedertaal), Engels (Zakelijk vloeiend), Duits (Basis)</div>
+  </div>
+
+</div>
+</body>
+</html>
