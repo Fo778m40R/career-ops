@@ -318,9 +318,12 @@ export async function renderHtmlToPdf(html, outputPath, opts = {}) {
       margin: {
         top: '0.6in',
         right: '0.6in',
-        bottom: '0.6in',
+        bottom: '0.75in',
         left: '0.6in',
       },
+      displayHeaderFooter: true,
+      headerTemplate: '<div></div>',
+      footerTemplate: '<div style="font-size:9px;color:#aaaaaa;width:100%;text-align:center;font-family:Arial,sans-serif;padding-bottom:4px;"><span class="pageNumber"></span>/<span class="totalPages"></span></div>',
       preferCSSPageSize: false,
     });
 

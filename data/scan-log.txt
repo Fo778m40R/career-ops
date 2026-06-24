@@ -1,0 +1,781 @@
+[22/05/2026 10:31:23,13] Starting career-ops scan... 
+Scanning 7 companies via API (114 skipped — no API detected)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Portal Scan — 2026-05-22
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies scanned:     7
+Total jobs found:      0
+Filtered by title:     0 removed
+Duplicates:            0 skipped
+New offers added:      0
+
+Errors (7):
+  ✗ Celonis: fetch failed
+  ✗ Forto: fetch failed
+  ✗ Wayve: fetch failed
+  ✗ Scandit: fetch failed
+  ✗ Aleph Alpha: fetch failed
+  ✗ DeepL: fetch failed
+  ✗ Black Forest Labs: fetch failed
+
+→ Run /career-ops pipeline to evaluate new offers.
+→ Share results and get help: https://discord.gg/8pRpHETxa4
+ℹ️  Limited to first 60 companies (use --limit N to change)
+
+🌐 Layer B scan — 60 companies via WebFetch
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Layer B Scan — 2026-05-22
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies fetched:   0
+Title matches found: 0
+Errors:              60
+New offers added:    0
+
+Errors:
+  ✗ Decent Espresso: fetch failed
+  ✗ La Marzocco: fetch failed
+  ✗ La Pavoni: fetch failed
+  ✗ Victoria Arduino: fetch failed
+  ✗ Gaggia: fetch failed
+  ✗ Slayer Espresso: fetch failed
+  ✗ Eureka: fetch failed
+  ✗ Mahlkonig: fetch failed
+  ✗ Niche Coffee: fetch failed
+  ✗ Acaia: fetch failed
+  ✗ Dak Coffee Roasters: fetch failed
+  ✗ Friedhats Coffee: fetch failed
+  ✗ Nomad Coffee: fetch failed
+  ✗ Rocket Espresso: fetch failed
+  ✗ ECM Manufacture: fetch failed
+  ✗ Profitec: fetch failed
+  ✗ Lelit: fetch failed
+  ✗ Dalla Corte: fetch failed
+  ✗ Rancilio Group: fetch failed
+  ✗ Sage / Breville: fetch failed
+  ✗ Lucca / Clive Coffee: fetch failed
+  ✗ Comandante: fetch failed
+  ✗ 1Zpresso: fetch failed
+  ✗ Fellow Products: fetch failed
+  ✗ Weber Workshops: fetch failed
+  ✗ Loveramics: fetch failed
+  ✗ KINTO: fetch failed
+  ✗ Origami: fetch failed
+  ✗ Hario: fetch failed
+  ✗ Wilfa: fetch failed
+  ✗ Timemore: fetch failed
+  ✗ The Barn: fetch failed
+  ✗ Gardelli Specialty Coffees: fetch failed
+  ✗ Square Mile Coffee: fetch failed
+  ✗ La Cabra: fetch failed
+  ✗ April Coffee Roasters: fetch failed
+  ✗ Five Elephant: fetch failed
+  ✗ Bonanza Coffee: fetch failed
+  ✗ Coffee Circle: fetch failed
+  ✗ Vaude: fetch failed
+  ✗ Ortovox: fetch failed
+  ✗ Salewa (Oberalp Group): fetch failed
+  ✗ Schoffel: fetch failed
+  ✗ Fischer Sports: fetch failed
+  ✗ Atomic: fetch failed
+  ✗ Komperdell: fetch failed
+  ✗ Deuter: fetch failed
+  ✗ Dynafit: fetch failed
+  ✗ Mammut: fetch failed
+  ✗ Black Diamond Europe: fetch failed
+  ✗ Edelrid: fetch failed
+  ✗ Petzl: fetch failed
+  ✗ Leki: fetch failed
+  ✗ Garmin: fetch failed
+  ✗ Wahoo Fitness: fetch failed
+  ✗ ABUS: fetch failed
+  ✗ Riese & Muller: fetch failed
+  ✗ Specialized: fetch failed
+  ✗ Brompton Bicycle: fetch failed
+  ✗ Too Good To Go: fetch failed
+
+→ Run /career-ops pipeline to evaluate new offers.
+[22/05/2026 10:31:27,10] Scan complete. 
+[01/06/2026 10:22:32,92] Starting career-ops scan... 
+Scanning 7 companies via API (114 skipped — no API detected)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Portal Scan — 2026-06-01
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies scanned:     7
+Total jobs found:      364
+Filtered by title:     356 removed
+Duplicates:            6 skipped
+New offers added:      2
+
+Errors (1):
+  ✗ Forto: HTTP 404
+
+New offers:
+  + Wayve | Product Manager, Driving Features | Sunnyvale
+  + Wayve | Staff Product Manager – Cloud Platform - AI Portal | London
+
+Results saved to data/pipeline.md and data/scan-history.tsv
+
+→ Run /career-ops pipeline to evaluate new offers.
+→ Share results and get help: https://discord.gg/8pRpHETxa4
+ℹ️  Limited to first 60 companies (use --limit N to change)
+
+🌐 Layer B scan — 60 companies via WebFetch
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Layer B Scan — 2026-06-01
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies fetched:   44
+Title matches found: 0
+Errors:              16
+New offers added:    0
+
+Errors:
+  ✗ La Marzocco: HTTP 503
+  ✗ Origami: fetch failed
+  ✗ Fellow Products: HTTP 404
+  ✗ Ortovox: HTTP 404
+  ✗ Schoffel: HTTP 404
+  ✗ Vaude: HTTP 404
+  ✗ Coffee Circle: HTTP 404
+  ✗ Salewa (Oberalp Group): HTTP 404
+  ✗ Komperdell: HTTP 404
+  ✗ Deuter: HTTP 404
+  ✗ Black Diamond Europe: HTTP 404
+  ✗ Dynafit: HTTP 404
+  ✗ Too Good To Go: fetch failed
+  ✗ Mammut: HTTP 404
+  ✗ Riese & Muller: HTTP 404
+  ✗ Specialized: HTTP 400
+
+→ Run /career-ops pipeline to evaluate new offers.
+[01/06/2026 10:22:51,48] Scan complete. 
+[02/06/2026 11:31:04,93] Starting career-ops scan... 
+Scanning 7 companies via API (114 skipped — no API detected)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Portal Scan — 2026-06-02
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies scanned:     7
+Total jobs found:      373
+Filtered by title:     366 removed
+Duplicates:            7 skipped
+New offers added:      0
+
+Errors (1):
+  ✗ Forto: HTTP 404
+
+→ Run /career-ops pipeline to evaluate new offers.
+→ Share results and get help: https://discord.gg/8pRpHETxa4
+ℹ️  Limited to first 60 companies (use --limit N to change)
+
+🌐 Layer B scan — 60 companies via WebFetch
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Layer B Scan — 2026-06-02
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies fetched:   44
+Title matches found: 0
+Errors:              16
+New offers added:    0
+
+Errors:
+  ✗ La Marzocco: HTTP 503
+  ✗ Origami: fetch failed
+  ✗ Fellow Products: HTTP 404
+  ✗ Ortovox: HTTP 404
+  ✗ Vaude: HTTP 404
+  ✗ Schoffel: HTTP 404
+  ✗ Salewa (Oberalp Group): HTTP 404
+  ✗ Coffee Circle: fetch failed
+  ✗ Komperdell: HTTP 404
+  ✗ Deuter: HTTP 404
+  ✗ Dynafit: HTTP 404
+  ✗ Black Diamond Europe: HTTP 404
+  ✗ Mammut: HTTP 404
+  ✗ Too Good To Go: fetch failed
+  ✗ Riese & Muller: HTTP 404
+  ✗ Specialized: HTTP 400
+
+→ Run /career-ops pipeline to evaluate new offers.
+[02/06/2026 11:31:24,37] Scan complete. 
+[04/06/2026 20:53:52,48] Starting career-ops scan... 
+Scanning 7 companies via API (114 skipped — no API detected)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Portal Scan — 2026-06-04
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies scanned:     7
+Total jobs found:      371
+Filtered by title:     364 removed
+Duplicates:            7 skipped
+New offers added:      0
+
+Errors (1):
+  ✗ Forto: HTTP 404
+
+→ Run /career-ops pipeline to evaluate new offers.
+→ Share results and get help: https://discord.gg/8pRpHETxa4
+ℹ️  Limited to first 60 companies (use --limit N to change)
+
+🌐 Layer B scan — 60 companies via WebFetch
+
+^C[05/06/2026  9:42:54,20] Starting career-ops scan... 
+Scanning 7 companies via API (114 skipped — no API detected)
+^C[06/06/2026 12:34:20,87] Starting career-ops scan... 
+Scanning 7 companies via API (114 skipped — no API detected)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Portal Scan — 2026-06-06
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies scanned:     7
+Total jobs found:      374
+Filtered by title:     367 removed
+Duplicates:            7 skipped
+New offers added:      0
+
+Errors (1):
+  ✗ Forto: HTTP 404
+
+→ Run /career-ops pipeline to evaluate new offers.
+→ Share results and get help: https://discord.gg/8pRpHETxa4
+ℹ️  Limited to first 60 companies (use --limit N to change)
+
+🌐 Layer B scan — 60 companies via WebFetch
+
+^C[08/06/2026 16:10:35,97] Starting career-ops scan... 
+Scanning 7 companies via API (114 skipped — no API detected)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Portal Scan — 2026-06-08
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies scanned:     7
+Total jobs found:      373
+Filtered by title:     366 removed
+Duplicates:            7 skipped
+New offers added:      0
+
+Errors (1):
+  ✗ Forto: HTTP 404
+
+→ Run /career-ops pipeline to evaluate new offers.
+→ Share results and get help: https://discord.gg/8pRpHETxa4
+ℹ️  Limited to first 60 companies (use --limit N to change)
+
+🌐 Layer B scan — 60 companies via WebFetch
+
+^C[09/06/2026 12:30:53,18] Starting career-ops scan... 
+Scanning 7 companies via API (114 skipped — no API detected)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Portal Scan — 2026-06-09
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies scanned:     7
+Total jobs found:      374
+Filtered by title:     367 removed
+Duplicates:            7 skipped
+New offers added:      0
+
+Errors (1):
+  ✗ Forto: HTTP 404
+
+→ Run /career-ops pipeline to evaluate new offers.
+→ Share results and get help: https://discord.gg/8pRpHETxa4
+ℹ️  Limited to first 60 companies (use --limit N to change)
+
+🌐 Layer B scan — 60 companies via WebFetch
+
+^C[10/06/2026 23:39:38,95] Starting career-ops scan... 
+Scanning 7 companies via API (114 skipped — no API detected)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Portal Scan — 2026-06-10
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies scanned:     7
+Total jobs found:      369
+Filtered by title:     362 removed
+Duplicates:            7 skipped
+New offers added:      0
+
+Errors (1):
+  ✗ Forto: HTTP 404
+
+→ Run /career-ops pipeline to evaluate new offers.
+→ Share results and get help: https://discord.gg/8pRpHETxa4
+ℹ️  Limited to first 60 companies (use --limit N to change)
+
+🌐 Layer B scan — 60 companies via WebFetch
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Layer B Scan — 2026-06-10
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies fetched:   3
+Title matches found: 0
+Errors:              57
+New offers added:    0
+
+Errors:
+  ✗ La Marzocco: HTTP 503
+  ✗ Gaggia: fetch failed
+  ✗ Slayer Espresso: This operation was aborted
+  ✗ Mahlkonig: fetch failed
+  ✗ Eureka: fetch failed
+  ✗ Acaia: fetch failed
+  ✗ Niche Coffee: fetch failed
+  ✗ Dak Coffee Roasters: fetch failed
+  ✗ Friedhats Coffee: fetch failed
+  ✗ Nomad Coffee: fetch failed
+  ✗ Rocket Espresso: fetch failed
+  ✗ ECM Manufacture: fetch failed
+  ✗ Lelit: fetch failed
+  ✗ Profitec: fetch failed
+  ✗ Dalla Corte: fetch failed
+  ✗ Rancilio Group: fetch failed
+  ✗ Sage / Breville: fetch failed
+  ✗ Lucca / Clive Coffee: fetch failed
+  ✗ Comandante: fetch failed
+  ✗ 1Zpresso: fetch failed
+  ✗ Weber Workshops: fetch failed
+  ✗ Fellow Products: fetch failed
+  ✗ Loveramics: fetch failed
+  ✗ KINTO: fetch failed
+  ✗ Hario: fetch failed
+  ✗ Origami: fetch failed
+  ✗ Timemore: fetch failed
+  ✗ Wilfa: fetch failed
+  ✗ Gardelli Specialty Coffees: fetch failed
+  ✗ The Barn: fetch failed
+  ✗ Square Mile Coffee: fetch failed
+  ✗ La Cabra: fetch failed
+  ✗ April Coffee Roasters: fetch failed
+  ✗ Five Elephant: fetch failed
+  ✗ Bonanza Coffee: fetch failed
+  ✗ Coffee Circle: fetch failed
+  ✗ Vaude: fetch failed
+  ✗ Ortovox: fetch failed
+  ✗ Salewa (Oberalp Group): fetch failed
+  ✗ Schoffel: fetch failed
+  ✗ Atomic: fetch failed
+  ✗ Fischer Sports: fetch failed
+  ✗ Deuter: fetch failed
+  ✗ Komperdell: fetch failed
+  ✗ Dynafit: fetch failed
+  ✗ Mammut: fetch failed
+  ✗ Black Diamond Europe: fetch failed
+  ✗ Edelrid: fetch failed
+  ✗ Petzl: fetch failed
+  ✗ Leki: fetch failed
+  ✗ Garmin: fetch failed
+  ✗ Wahoo Fitness: fetch failed
+  ✗ ABUS: fetch failed
+  ✗ Riese & Muller: fetch failed
+  ✗ Specialized: fetch failed
+  ✗ Brompton Bicycle: fetch failed
+  ✗ Too Good To Go: fetch failed
+
+→ Run /career-ops pipeline to evaluate new offers.
+[10/06/2026 23:40:07,60] Scan complete. 
+[11/06/2026 11:31:25,39] Starting career-ops scan... 
+Scanning 7 companies via API (114 skipped — no API detected)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Portal Scan — 2026-06-11
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies scanned:     7
+Total jobs found:      367
+Filtered by title:     360 removed
+Duplicates:            7 skipped
+New offers added:      0
+
+Errors (1):
+  ✗ Forto: HTTP 404
+
+→ Run /career-ops pipeline to evaluate new offers.
+→ Share results and get help: https://discord.gg/8pRpHETxa4
+ℹ️  Limited to first 60 companies (use --limit N to change)
+
+🌐 Layer B scan — 60 companies via WebFetch
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Layer B Scan — 2026-06-11
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies fetched:   43
+Title matches found: 0
+Errors:              17
+New offers added:    0
+
+Errors:
+  ✗ La Marzocco: HTTP 503
+  ✗ Fellow Products: HTTP 404
+  ✗ Origami: fetch failed
+  ✗ Ortovox: HTTP 403
+  ✗ Vaude: HTTP 404
+  ✗ Schoffel: HTTP 404
+  ✗ Coffee Circle: HTTP 404
+  ✗ Salewa (Oberalp Group): HTTP 404
+  ✗ Deuter: HTTP 404
+  ✗ Komperdell: HTTP 404
+  ✗ Black Diamond Europe: HTTP 404
+  ✗ Mammut: HTTP 404
+  ✗ Wahoo Fitness: HTTP 403
+  ✗ Dynafit: HTTP 404
+  ✗ Too Good To Go: fetch failed
+  ✗ Specialized: HTTP 400
+  ✗ Riese & Muller: HTTP 404
+
+→ Run /career-ops pipeline to evaluate new offers.
+[11/06/2026 11:31:45,90] Scan complete. 
+[12/06/2026 13:06:28,65] Starting career-ops scan... 
+Scanning 7 companies via API (114 skipped — no API detected)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Portal Scan — 2026-06-12
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies scanned:     7
+Total jobs found:      370
+Filtered by title:     363 removed
+Duplicates:            7 skipped
+New offers added:      0
+
+Errors (1):
+  ✗ Forto: HTTP 404
+
+→ Run /career-ops pipeline to evaluate new offers.
+→ Share results and get help: https://discord.gg/8pRpHETxa4
+[13/06/2026  8:00:02,43] Starting career-ops scan... 
+Scanning 7 companies via API (114 skipped — no API detected)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Portal Scan — 2026-06-13
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies scanned:     7
+Total jobs found:      372
+Filtered by title:     365 removed
+Duplicates:            7 skipped
+New offers added:      0
+
+Errors (1):
+  ✗ Forto: HTTP 404
+
+→ Run /career-ops pipeline to evaluate new offers.
+→ Share results and get help: https://discord.gg/8pRpHETxa4
+ℹ️  Limited to first 60 companies (use --limit N to change)
+
+🌐 Layer B scan — 60 companies via WebFetch
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Layer B Scan — 2026-06-13
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies fetched:   43
+Title matches found: 0
+Errors:              17
+New offers added:    0
+
+Errors:
+  ✗ La Marzocco: HTTP 503
+  ✗ Fellow Products: HTTP 404
+  ✗ Origami: fetch failed
+  ✗ Ortovox: HTTP 403
+  ✗ Coffee Circle: HTTP 404
+  ✗ Vaude: HTTP 404
+  ✗ Schoffel: HTTP 404
+  ✗ Salewa (Oberalp Group): HTTP 404
+  ✗ Komperdell: HTTP 404
+  ✗ Deuter: HTTP 404
+  ✗ Black Diamond Europe: HTTP 404
+  ✗ Dynafit: HTTP 404
+  ✗ Wahoo Fitness: HTTP 403
+  ✗ Mammut: HTTP 404
+  ✗ Too Good To Go: fetch failed
+  ✗ Specialized: HTTP 400
+  ✗ Riese & Muller: HTTP 404
+
+→ Run /career-ops pipeline to evaluate new offers.
+[13/06/2026  8:00:18,19] Scan complete. 
+[15/06/2026 15:49:44,49] Starting career-ops scan... 
+Scanning 7 companies via API (114 skipped — no API detected)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Portal Scan — 2026-06-15
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies scanned:     7
+Total jobs found:      379
+Filtered by title:     372 removed
+Duplicates:            7 skipped
+New offers added:      0
+
+Errors (1):
+  ✗ Forto: HTTP 404
+
+→ Run /career-ops pipeline to evaluate new offers.
+→ Share results and get help: https://discord.gg/8pRpHETxa4
+ℹ️  Limited to first 60 companies (use --limit N to change)
+
+🌐 Layer B scan — 60 companies via WebFetch
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Layer B Scan — 2026-06-15
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies fetched:   43
+Title matches found: 0
+Errors:              17
+New offers added:    0
+
+Errors:
+  ✗ La Marzocco: HTTP 503
+  ✗ Fellow Products: HTTP 404
+  ✗ Origami: fetch failed
+  ✗ Ortovox: HTTP 404
+  ✗ Vaude: HTTP 404
+  ✗ Schoffel: HTTP 404
+  ✗ Coffee Circle: HTTP 404
+  ✗ Salewa (Oberalp Group): HTTP 404
+  ✗ Deuter: HTTP 404
+  ✗ Komperdell: HTTP 404
+  ✗ Black Diamond Europe: HTTP 404
+  ✗ Mammut: HTTP 404
+  ✗ Dynafit: HTTP 404
+  ✗ Wahoo Fitness: HTTP 403
+  ✗ Too Good To Go: fetch failed
+  ✗ Riese & Muller: HTTP 404
+  ✗ Specialized: HTTP 400
+
+→ Run /career-ops pipeline to evaluate new offers.
+[15/06/2026 15:50:04,61] Scan complete. 
+[16/06/2026 13:01:46,81] Starting career-ops scan... 
+Scanning 7 companies via API (114 skipped — no API detected)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Portal Scan — 2026-06-16
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies scanned:     7
+Total jobs found:      0
+Filtered by title:     0 removed
+Duplicates:            0 skipped
+New offers added:      0
+
+Errors (7):
+  ✗ Celonis: fetch failed
+  ✗ Forto: fetch failed
+  ✗ Wayve: fetch failed
+  ✗ Scandit: fetch failed
+  ✗ Aleph Alpha: fetch failed
+  ✗ DeepL: fetch failed
+  ✗ Black Forest Labs: fetch failed
+
+→ Run /career-ops pipeline to evaluate new offers.
+→ Share results and get help: https://discord.gg/8pRpHETxa4
+ℹ️  Limited to first 60 companies (use --limit N to change)
+
+🌐 Layer B scan — 60 companies via WebFetch
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Layer B Scan — 2026-06-16
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies fetched:   0
+Title matches found: 0
+Errors:              60
+New offers added:    0
+
+Errors:
+  ✗ Decent Espresso: fetch failed
+  ✗ La Marzocco: fetch failed
+  ✗ La Pavoni: fetch failed
+  ✗ Victoria Arduino: fetch failed
+  ✗ Gaggia: fetch failed
+  ✗ Slayer Espresso: fetch failed
+  ✗ Eureka: fetch failed
+  ✗ Mahlkonig: fetch failed
+  ✗ Niche Coffee: fetch failed
+  ✗ Acaia: fetch failed
+  ✗ Dak Coffee Roasters: fetch failed
+  ✗ Friedhats Coffee: fetch failed
+  ✗ Nomad Coffee: fetch failed
+  ✗ Rocket Espresso: fetch failed
+  ✗ ECM Manufacture: fetch failed
+  ✗ Profitec: fetch failed
+  ✗ Lelit: fetch failed
+  ✗ Dalla Corte: fetch failed
+  ✗ Rancilio Group: fetch failed
+  ✗ Sage / Breville: fetch failed
+  ✗ Lucca / Clive Coffee: fetch failed
+  ✗ Comandante: fetch failed
+  ✗ 1Zpresso: fetch failed
+  ✗ Fellow Products: fetch failed
+  ✗ Weber Workshops: fetch failed
+  ✗ Loveramics: fetch failed
+  ✗ KINTO: fetch failed
+  ✗ Origami: fetch failed
+  ✗ Hario: fetch failed
+  ✗ Wilfa: fetch failed
+  ✗ Timemore: fetch failed
+  ✗ The Barn: fetch failed
+  ✗ Gardelli Specialty Coffees: fetch failed
+  ✗ Square Mile Coffee: fetch failed
+  ✗ La Cabra: fetch failed
+  ✗ April Coffee Roasters: fetch failed
+  ✗ Five Elephant: fetch failed
+  ✗ Bonanza Coffee: fetch failed
+  ✗ Coffee Circle: fetch failed
+  ✗ Vaude: fetch failed
+  ✗ Ortovox: fetch failed
+  ✗ Salewa (Oberalp Group): fetch failed
+  ✗ Schoffel: fetch failed
+  ✗ Fischer Sports: fetch failed
+  ✗ Atomic: fetch failed
+  ✗ Komperdell: fetch failed
+  ✗ Deuter: fetch failed
+  ✗ Dynafit: fetch failed
+  ✗ Mammut: fetch failed
+  ✗ Black Diamond Europe: fetch failed
+  ✗ Edelrid: fetch failed
+  ✗ Petzl: fetch failed
+  ✗ Leki: fetch failed
+  ✗ Garmin: fetch failed
+  ✗ Wahoo Fitness: fetch failed
+  ✗ ABUS: fetch failed
+  ✗ Riese & Muller: fetch failed
+  ✗ Specialized: fetch failed
+  ✗ Brompton Bicycle: fetch failed
+  ✗ Too Good To Go: fetch failed
+
+→ Run /career-ops pipeline to evaluate new offers.
+[16/06/2026 13:01:50,18] Scan complete. 
+[18/06/2026 13:21:28,29] Starting career-ops scan... 
+Scanning 7 companies via API (114 skipped — no API detected)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Portal Scan — 2026-06-18
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies scanned:     7
+Total jobs found:      382
+Filtered by title:     376 removed
+Duplicates:            6 skipped
+New offers added:      0
+
+Errors (1):
+  ✗ Forto: HTTP 404
+
+→ Run /career-ops pipeline to evaluate new offers.
+→ Share results and get help: https://discord.gg/8pRpHETxa4
+ℹ️  Limited to first 60 companies (use --limit N to change)
+
+🌐 Layer B scan — 60 companies via WebFetch
+
+^C[22/06/2026 13:09:50,47] Starting career-ops scan... 
+Scanning 7 companies via API (114 skipped — no API detected)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Portal Scan — 2026-06-22
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies scanned:     7
+Total jobs found:      383
+Filtered by title:     377 removed
+Duplicates:            6 skipped
+New offers added:      0
+
+Errors (1):
+  ✗ Forto: HTTP 404
+
+→ Run /career-ops pipeline to evaluate new offers.
+→ Share results and get help: https://discord.gg/8pRpHETxa4
+ℹ️  Limited to first 60 companies (use --limit N to change)
+
+🌐 Layer B scan — 60 companies via WebFetch
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Layer B Scan — 2026-06-22
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies fetched:   43
+Title matches found: 0
+Errors:              17
+New offers added:    0
+
+Errors:
+  ✗ La Marzocco: HTTP 503
+  ✗ Fellow Products: HTTP 404
+  ✗ Origami: fetch failed
+  ✗ Coffee Circle: HTTP 404
+  ✗ Ortovox: HTTP 404
+  ✗ Schoffel: HTTP 404
+  ✗ Vaude: HTTP 404
+  ✗ Deuter: HTTP 404
+  ✗ Komperdell: HTTP 404
+  ✗ Salewa (Oberalp Group): HTTP 404
+  ✗ Black Diamond Europe: HTTP 404
+  ✗ Leki: HTTP 400
+  ✗ Dynafit: HTTP 404
+  ✗ Mammut: HTTP 404
+  ✗ Specialized: HTTP 400
+  ✗ Too Good To Go: fetch failed
+  ✗ Riese & Muller: HTTP 404
+
+→ Run /career-ops pipeline to evaluate new offers.
+[22/06/2026 13:10:02,29] Scan complete. 
+[23/06/2026  8:00:02,29] Starting career-ops scan... 
+Scanning 7 companies via API (114 skipped — no API detected)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Portal Scan — 2026-06-23
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies scanned:     7
+Total jobs found:      381
+Filtered by title:     373 removed
+Duplicates:            7 skipped
+New offers added:      1
+
+Errors (1):
+  ✗ Forto: This operation was aborted
+
+New offers:
+  + Wayve | Automotive Security Product Lead | Sunnyvale
+
+Results saved to data/pipeline.md and data/scan-history.tsv
+
+→ Run /career-ops pipeline to evaluate new offers.
+→ Share results and get help: https://discord.gg/8pRpHETxa4
+ℹ️  Limited to first 60 companies (use --limit N to change)
+
+🌐 Layer B scan — 60 companies via WebFetch
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Layer B Scan — 2026-06-23
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies fetched:   43
+Title matches found: 0
+Errors:              17
+New offers added:    0
+
+Errors:
+  ✗ La Marzocco: HTTP 503
+  ✗ Fellow Products: HTTP 404
+  ✗ Origami: fetch failed
+  ✗ Coffee Circle: HTTP 404
+  ✗ Ortovox: HTTP 404
+  ✗ Vaude: HTTP 404
+  ✗ Schoffel: HTTP 404
+  ✗ Komperdell: HTTP 404
+  ✗ Deuter: HTTP 404
+  ✗ Salewa (Oberalp Group): HTTP 404
+  ✗ Black Diamond Europe: HTTP 404
+  ✗ Dynafit: HTTP 404
+  ✗ Leki: HTTP 400
+  ✗ Mammut: HTTP 404
+  ✗ Riese & Muller: HTTP 404
+  ✗ Too Good To Go: fetch failed
+  ✗ Specialized: HTTP 400
+
+→ Run /career-ops pipeline to evaluate new offers.
+[23/06/2026  8:00:22,73] Scan complete. 
